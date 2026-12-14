@@ -1,0 +1,10 @@
+.venv/
+data/
+__pycache__/
+*.pyc
+.vercel/
+
+# personal settings (copy the .example files)
+web/config.js
+web/vercel.json
+tools/app_icons.sql

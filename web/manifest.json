@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "HeMo – Laptop health",
+  "short_name": "HeMo",
+  "description": "Your laptop's health and power controls, from anywhere.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e0e0e",
+  "theme_color": "#0e0e0e",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Shut down", "short_name": "Shut down", "url": "/?tab=power&do=shutdown",
+      "icons": [{ "src": "/icons/shortcut-96.png", "sizes": "96x96" }] },
+    { "name": "Shut down when downloads finish", "short_name": "After downloads", "url": "/?tab=power&do=downloads",
+      "icons": [{ "src": "/icons/shortcut-96.png", "sizes": "96x96" }] },
+    { "name": "Storage", "short_name": "Storage", "url": "/?tab=storage",
+      "icons": [{ "src": "/icons/shortcut-96.png", "sizes": "96x96" }] }
+  ]
+}
