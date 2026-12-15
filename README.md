@@ -13,6 +13,19 @@ A health monitor and remote control for a Windows laptop, used from your phone.
 - Media and volume control, gaming card, PIN or fingerprint for risky actions
 - Installable on the phone, with a separate desktop layout
 
+## Screenshots
+
+Phone layout and desktop layout, from the same app (a person's name, Wi-Fi name and the song title were hidden).
+
+<p>
+  <img src="docs/screenshots/phone-home.png" width="260" alt="Home on a phone">
+  <img src="docs/screenshots/phone-power.png" width="260" alt="Power controls on a phone">
+</p>
+
+![Home on desktop](docs/screenshots/desktop-home.png)
+![Power on desktop](docs/screenshots/desktop-power.png)
+![Insights on desktop](docs/screenshots/desktop-insights.png)
+
 ## How it works
 
 ```
